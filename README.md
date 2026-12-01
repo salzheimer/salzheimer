@@ -1,13 +1,13 @@
 ## Hi there 👋
 
 
-My name is Scott, and I am an experienced Software Engineer primarily in the Microsoft Ecosystem with excursions in Python, Java, and JS frameworks.
+My name is Scott, and I am an experienced Software Engineer, primarily in the Microsoft Ecosystem, with experience in Python, Java, and JS frameworks.
 
 
 
 - 🔭 I’m currently working on
-  -  A meal planning application using Postgres, React, C# .NET 10 microservices, and Docker containers
-  -  VPP/DERMS simulator using Postgres, C#, .NET 10, Python, Docker Containers
+  -  A meal planning application using Postgres, React, C# .NET 10 microservices, and Docker containers [here](https://github.com/salzheimer/mealplanner)
+  -  VPP/DERMS simulator using Postgres, C#, .NET 10, Python, Docker Containers [here](https://github.com/salzheimer/derms-vpp-simulator)
   -  IOT Thermostat using a Raspberry Pi Pico with MicroPython connected to an Azure IOT hub. View the project [here](https://github.com/salzheimer/IOT-Thermostat)
 - 🌱 I’m currently learning
   -  Platform Engineering concepts, including refining Kubernetes skills
